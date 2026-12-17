@@ -39,7 +39,7 @@
 |---|---|---|
 | [🏥 Retinal Disease Diagnosis](https://github.com/Somesh172005/AI-Powered-Retinal-Disease-Diagnosis-from-OCT-Scans) | CNN model to classify OCT scans into 4 categories | TensorFlow, Keras, Python |
 | [🎬 Movie Recommendation System](https://github.com/Somesh172005/Movie-recommendation-system-) | Content-Based + Collaborative Filtering | Python, Scikit-learn |
-
+| [ Interview coach](https://github.com/somesh-official/AI-Multimodal-Interview-Coach-) | Interview coach | Python |
 ---
 
 ### 📊 GitHub Stats
